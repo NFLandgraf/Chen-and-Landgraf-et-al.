@@ -18,9 +18,7 @@ This README describes the eight supplied source files and their usage:
 
 Inscopix processing, CaImAn quality control, CASCADE, and Suite2p may require separate environments.
 
-Paper: [FULL PUBLICATION OR PREPRINT CITATION].
-Code version: [RELEASE TAG].
-Archived code DOI: [VERSION-SPECIFIC ZENODO DOI].
+Paper-DOI: doi: 10.64898/2026.12.18.775342
 
 Original information required to reanalyze the data in this paper is available from Lars Paeger (Lars.Paeger@dzne.de) upon request.
 For questions about these scripts or access to the required inputs, contact Lars Paeger (Lars.Paeger@dzne.de).
